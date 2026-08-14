@@ -137,48 +137,6 @@ leaf_project_workspace/
     └── pubspec.yaml             # Flutter Package Dependencies & Launcher Icon Config
 ```
 
-## How to Push to GitHub
-
-```bash
-# Initialize local repository (if not already initialized)
-git init
-
-# Add remote origin
-git remote add origin https://github.com/Bharath-vinayagam/leaf_front.git
-
-# Add files and check status
-git add .
-git status
-
-# Commit changes
-git commit -m "feat: complete leaf disease detector app with Vercel ONNX API and custom launcher icon"
-
-# Push to main branch
-git branch -M main
-git push -u origin main
-```
-
-### Suggested `.gitignore` entries:
-```text
-# Flutter / Dart
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-build/
-*.apk
-
-# Python / Environment
-__pycache__/
-*.pyc
-venv/
-.env
-
-# IDE & OS
-.vscode/
-.idea/
-.DS_Store
-```
-
 ## Contact / Attribution & Repositories
 - **Project Maintainer:** Bharath (<beastobharath12@gmail.com>)
 - **Frontend App Repo:** [leaf_front](https://github.com/Bharath-vinayagam/leaf_front)
